@@ -2,7 +2,7 @@
 
 An AI-assisted quoting workflow tool built for rapid-prototyping and custom manufacturing Applications Engineers. It converts unstructured customer RFQ emails into structured technical specs, runs deterministic Design-for-Manufacturability (DFM) checks, and drafts ready-to-send customer clarification emails.
 
-🔗 **Live Demo:** [Add your Streamlit Cloud URL here after Step 3]  
+🔗 **Live Demo:** (https://rfq-triage-copilot.streamlit.app/)  
 📄 **Product Requirements:** See [`PRD.md`](./PRD.md)  
 📊 **Evaluation Logs:** See [`eval_results.csv`](./eval_results.csv)
 
