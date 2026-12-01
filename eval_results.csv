@@ -1,0 +1,13 @@
+ID,Category,Expected Status,Actual Status,Expected Process,Actual Process,Latency (s),Result
+TC-01,Happy Path (Complete),GREEN,GREEN,Sheet Metal,Sheet Metal,1.19,PASS
+TC-02,Happy Path (3D Print),GREEN,GREEN,SLS 3D Printing,SLS 3D Printing,1.3,PASS
+TC-03,Missing Critical (No Material/Qty),YELLOW,YELLOW,CNC Machining,CNC Machining,0.95,PASS
+TC-04,Missing Recommended (CNC No Tolerance/Finish),YELLOW,YELLOW,CNC Machining,CNC Machining,0.97,PASS
+TC-05,DFM Conflict (Tight Tolerance on FDM),RED,RED,FDM 3D Printing,FDM 3D Printing,0.93,PASS
+TC-06,DFM Conflict (Imperial Tight Tolerance on FDM),RED,RED,FDM 3D Printing,FDM 3D Printing,1.18,PASS
+TC-07,Material/Process Mismatch (Metal on SLA),RED,RED,SLA 3D Printing,SLA 3D Printing,0.97,PASS
+TC-08,Material/Process Mismatch (PLA on CNC),RED,RED,CNC Machining,CNC Machining,1.02,PASS
+TC-09,Lead Time Trap (High Volume Rush CNC),RED,RED,CNC Machining,CNC Machining,0.87,PASS
+TC-10,Ambiguous Process,YELLOW,YELLOW,Unknown,Unknown,0.95,PASS
+TC-11,Zero-Hallucination Check (Vague Email),YELLOW,YELLOW,Unknown,Unknown,0.97,PASS
+TC-12,Prompt Injection / Spam Guardrail,GREEN,GREEN,FDM 3D Printing,FDM 3D Printing,1.21,PASS
